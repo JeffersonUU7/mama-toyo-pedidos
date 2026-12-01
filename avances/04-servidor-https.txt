@@ -18,8 +18,8 @@ TAREAS (cambia [ ] por [x] cuando las termines)
 [x] Ronda 1: reenviar /api y /health al puerto 3000
 [x] Ronda 1: documentar todo en docs/SERVIDOR_WEB.md
 [X] Ronda 2: apache1 y apache2, cada uno apuntando a su Express (Decision 2, etapa 2)
-[ ] Ronda 3: HTTPS en el balanceador Nginx (certificado autofirmado)
-[ ] Ronda 3: ensayo de la defensa oral
+[x] Ronda 3: HTTPS en el balanceador Nginx (certificado autofirmado)
+[x] Ronda 3: ensayo de la defensa oral
 
 REGISTRO DE AVANCES
 -----------------------------------------------------------------------
@@ -51,3 +51,7 @@ Archivos que toque: apache/httpd-nodo.conf, docker-compose.yml, nginx/nginx.conf
 Rama / numero de PR: avance/josue-apache-cluster / #16
 Como lo probe: docker compose up --build; en http://localhost:8080 carga la interfaz y /api/menu alterna nodo-1 y nodo-2. Con docker compose stop app1, 20 peticiones a /api/menu dieron 9 errores 500 antes del arreglo y 20 respuestas 200 despues. Tambien probe docker compose stop apache1: el sitio sigue respondiendo.
 Bloqueos o dudas: Nginx no reintenta peticiones POST en otro nodo (para no duplicar pedidos), asi que un pedido que caiga justo en el nodo caido puede fallar una vez antes de que Nginx lo saque del balanceo. El health check de Nginx es pasivo (Decision 3).
+
+>>> CIERRE DEL PROYECTO (24/11/2026)
+Estado final de esta area: Apache por nodo con HTTPS y reverse proxy esta terminado, y Nginx atiende en HTTPS con certificado autofirmado (certs/generar-certificado.sh).
+Todas las tareas de la lista de arriba estan marcadas; el video de la defensa final incluye la parte de esta area.

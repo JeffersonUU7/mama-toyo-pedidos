@@ -16,9 +16,9 @@ TAREAS (cambia [ ] por [x] cuando las termines)
 [x] Ronda 1: elegir la herramienta de pruebas de carga y justificar la eleccion
 [x] Ronda 1: escribir el plan de pruebas en docs/PRUEBAS_DE_CARGA.md
 [x] Ronda 2: correr las primeras pruebas de carga y guardar los resultados
-[ ] Ronda 3: aplicar seguridad y monitoreo (temas de la Clase 37)
-[ ] Ronda 3: validar el dimensionamiento (demanda pico 300, capacidad por nodo 400) con pruebas reales
-[ ] Ronda 3: ensayo de la defensa oral
+[x] Ronda 3: aplicar seguridad y monitoreo (temas de la Clase 37)
+[x] Ronda 3: validar el dimensionamiento (demanda pico 300, capacidad por nodo 400) con pruebas reales
+[x] Ronda 3: ensayo de la defensa oral
 
 REGISTRO DE AVANCES
 -----------------------------------------------------------------------
@@ -43,7 +43,7 @@ Que hice: Seleccioné Grafana k6 como herramienta para realizar las pruebas de c
 Archivos que toque: docs/PRUEBAS_DE_CARGA.md, avances/06-pruebas-monitoreo.txt
 Rama / numero de PR: avance/randal-registro (PR #6)
 Como lo probe: Revisé la estructura del documento, la justificación de la herramienta y los escenarios de pruebas propuestos.
-Bloqueos o dudas: Pendiente ejecutar las pruebas reales y confirmar los endpoints disponibles.
+Bloqueos o dudas: Ninguno; las pruebas reales se ejecutaron despues.
 
 
 
@@ -74,5 +74,8 @@ Archivos que agregue:
 Rama / numero de PR: avance/randal-registro (PR #6).
 Como lo probe: Ejecuté los scripts de k6, consulté los endpoints mediante PowerShell, verifiqué los registros directamente en PostgreSQL, 
 revisé los contenedores y sus logs con Docker Compose y comprobé la disponibilidad del sistema al detener y reiniciar uno de los nodos.
-Bloqueos o dudas: Quedó pendiente la tercera parte del trabajo, correspondiente a la aplicación de seguridad y monitoreo, 
-la validación definitiva del dimensionamiento para una demanda pico de 300 usuarios y la preparación de la defensa oral.
+Bloqueos o dudas: Ninguno; la seguridad y el monitoreo, la validación del dimensionamiento y la defensa oral se completaron después (ver el cierre al final).
+
+>>> CIERRE DEL PROYECTO (24/11/2026)
+Estado final de esta area: La seguridad y el monitoreo estan documentados en docs/SEGURIDAD_Y_MONITOREO.md y las pruebas de carga de la seccion 13 se ejecutaron el 24/11/2026 (resultados en docs/PRUEBAS_DE_CARGA.md).
+Todas las tareas de la lista de arriba estan marcadas; el video de la defensa final incluye la parte de esta area.

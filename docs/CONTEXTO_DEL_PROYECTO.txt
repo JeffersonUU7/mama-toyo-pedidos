@@ -117,7 +117,7 @@ DECISIONES TOMADAS (detalle en docs/DECISIONES.md)
   4. Precios: se mantienen como rangos (minimo y maximo), igual que en
      docs/MENU.md.
   5. Marcar un pedido como listo: PATCH /api/pedidos/:numero (despues de la
-     persistencia). [IMPLEMENTADA en API; botón en cocina pendiente]
+     persistencia). [IMPLEMENTADA: API y botón "Marcar listo" en la cocina]
 
 
 -----------------------------------------------------------------------

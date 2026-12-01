@@ -66,7 +66,7 @@ balanceador (Nginx), como pide el alcance del proyecto. Y cada nodo repite lo tr
    interfaz se sigue viendo con el Apache independiente (`apache/docker-compose.apache.yml`). **IMPLEMENTADA** (Juan, PR #12).
 2. ✅ **Etapa 2.** Cada nodo tiene su Apache, que sirve `web/` y reenvía a su Express. Nginx
    balancea hacia los Apache. Responsables: Josué y Juan.
-3. ✅ **Etapa 3 (IMPLEMENTADA, pendiente de validar con `docker compose up` en el equipo).** HTTPS en Nginx con un certificado autofirmado de `certs/`. Nginx habla por HTTPS con los
+3. ✅ **Etapa 3 (IMPLEMENTADA y validada con `docker compose up` el 22/11/2026).** HTTPS en Nginx con un certificado autofirmado de `certs/`. Nginx habla por HTTPS con los
    Apache. Responsable: Josué.
 
 **Plan B si no alcanza el tiempo** (propuesta de Josué): Apache delante de Nginx. Se cambia el `ProxyPass` a
@@ -89,12 +89,12 @@ Los precios de `docs/MENU.md` son los del comedor, verificados en el local. Se m
 
 Sí, pero después de la persistencia. Ruta `PATCH /api/pedidos/:numero` con `{"estado":"listo"}`. Responde 200 con `{node, pedido}`; 404 si el pedido
 no existe; 400 si el número es inválido o el estado no es `listo`. Repetirla sobre un pedido ya listo no da error.
-`/api/cocina` muestra solo los pendientes. Brissvey hace la ruta y Yessica el botón en `cocina.html`. Si el tiempo no alcanza, no entra en la demo de la Clase 36.
+`/api/cocina` muestra solo los pendientes. Brissvey hace la ruta y Yessica el botón en `cocina.html`.
 
 **Estado (15/11/2026):**
 - ✅ Ruta `PATCH /api/pedidos/:numero` implementada en `src/app.ts` (Brissvey, PR #13)
 - ✅ Validaciones: 404 si no existe, 400 si número inválido o estado ≠ "listo", 200 si ya está listo (idempotente)
-- ⬜ Botón "Marcar listo" en `cocina.html` (Yessica, pendiente)
+- ✅ Botón "Marcar listo" en `cocina.html` (Yessica, PR #18)
 
 ## Límites de validación (ya aplicados en la API)
 

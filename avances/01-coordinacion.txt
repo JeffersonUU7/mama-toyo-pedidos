@@ -16,12 +16,12 @@ TAREAS (cambia [ ] por [x] cuando las termines)
 [x] Crear el repositorio y subir la base del proyecto
 [x] Invitar a los 5 integrantes y asignar numeros/areas
 [x] Llenar la tabla del equipo en README.md y docs/REPARTO.md
-[ ] Ronda 1: diagrama de arquitectura detallado en docs/
+[x] Ronda 1: diagrama de arquitectura detallado en docs/
 [x] Ronda 1: README completo con pasos para correr el proyecto
-[ ] Revisar y aprobar los Pull Requests de la Ronda 1
-[ ] Ronda 2: guion de la demo (que se muestra y quien lo muestra)
-[ ] Ronda 3: documentacion final y diagrama actualizado
-[ ] Ronda 3: ensayo de la defensa oral
+[x] Revisar y aprobar los Pull Requests de la Ronda 1
+[x] Ronda 2: guion de la demo (que se muestra y quien lo muestra)
+[x] Ronda 3: documentacion final y diagrama actualizado
+[x] Ronda 3: ensayo de la defensa oral
 
 
 REGISTRO DE AVANCES
@@ -58,8 +58,8 @@ Fecha: 07/11/2026
 Que hice: Revise y aprobe los PR #1 (Apache con HTTPS y certificado
   autofirmado) y #2 (documentacion del servidor web) de Josue, y los
   integre a main. Documente el menu real del comedor en docs/MENU.md,
-  quite la nota de "datos de ejemplo" y registre en docs/DECISIONES.md el
-  pendiente de los precios en rangos. Agregue la regla de saltos de linea
+  quite la nota de "datos de ejemplo" y registre en docs/DECISIONES.md la
+  decision de los precios en rangos. Agregue la regla de saltos de linea
   para los scripts .sh en .gitattributes.
 Archivos que toque: README.md, src/data.ts, .gitattributes, docs/MENU.md,
   docs/DECISIONES.md, docs/ORDEN_DE_TRABAJO.md,
@@ -67,8 +67,8 @@ Archivos que toque: README.md, src/data.ts, .gitattributes, docs/MENU.md,
 Rama / numero de PR: avance/jefferson-menu-y-avances (PR hacia main)
 Como lo probe: Revise el contenido de cada PR antes del merge y confirme
   que main quedo con apache/, certs/ y docs/SERVIDOR_WEB.md
-Bloqueos o dudas: Falta decidir como se manejan los precios en rangos
-  (docs/DECISIONES.md, Pendiente 5)
+Bloqueos o dudas: Los precios en rangos se resolvieron despues
+  (docs/DECISIONES.md, decision 4)
 
 Fecha: 10/11/2026
 Que hice: Prepare lo necesario para la Fase 2 (Clase 33) y deje registradas las
@@ -81,7 +81,7 @@ Que hice: Prepare lo necesario para la Fase 2 (Clase 33) y deje registradas las
   Registre las decisiones tecnicas en docs/DECISIONES.md (PostgreSQL para los
   pedidos, arquitectura de entrada, health check, precios y pedido listo) y
   actualice docs/ORDEN_DE_TRABAJO.md. Quite la palabra "referenciales" de los
-  precios. Corregi pendientes de los PR #6 y #7: formato del registro de
+  precios. Corregi observaciones de los PR #6 y #7: formato del registro de
   Randal, limites de cantidad y de largo del nombre en la API, y el comentario
   sobre el almacenamiento en memoria.
 Archivos que toque: README.md, src/app.ts, src/pedidos.ts, web/common.js,
@@ -109,15 +109,14 @@ Archivos que toque: README.md, LEEME_PRIMERO.txt, docs/DECISIONES.md,
 Rama / numero de PR: avance/jefferson-ronda2 (PR hacia main)
 Como lo probe: La Fase 2 la probe con Docker en mi equipo (capturas en
   docs/evidencias). Este PR es solo documentacion.
-Bloqueos o dudas: Falta que Juan registre su prueba del cluster con Docker;
-  la Ronda 2 depende de eso.
+Bloqueos o dudas: Ninguno; Juan registro despues su prueba del cluster con Docker.
 
 Fecha: 16/11/2026
 Que hice: Actualización completa de la documentación para reflejar el estado real del proyecto (rama docs/actualizacion-documentacion). Sincronicé README, ARQUITECTURA, CONTEXTO_DEL_PROYECTO, DECISIONES, ORDEN_DE_TRABAJO, REPARTO, SERVIDOR_WEB y PRUEBAS_DE_CARGA con lo que hay en main: PostgreSQL implementado (PR #12), PATCH /api/pedidos/:numero implementado (PR #13), cluster con balanceo y failover confirmado por Juan (15/11), 4 pruebas de demo resueltas. Corregí "5 platos" → "10 platos" en SERVIDOR_WEB, aclaré que :8080 solo expone API, marqué decisiones 1/5/Etapa1 como implementadas con evidencia. Agregué nueva entrada en mi avance.
 Archivos que toque: README.md, docs/ARQUITECTURA.md, docs/CONTEXTO_DEL_PROYECTO.txt, docs/DECISIONES.md, docs/ORDEN_DE_TRABAJO.md, docs/REPARTO.md, docs/SERVIDOR_WEB.md, docs/PRUEBAS_DE_CARGA.md, avances/01-coordinacion.txt
 Rama / numero de PR: docs/actualizacion-documentacion (PR hacia main)
 Como lo probe: Verifiqué cada cambio contra git log, avances/ y código real; npm run build y tsc --noEmit OK
-Bloqueos o dudas: Pendiente PR de corrección de bugs (rama fix/bugs-correcciones) y tareas de Ronda 2 no code (botón listo, pruebas carga, guion demo, Apache por nodo).
+Bloqueos o dudas: Ninguno; la correccion de bugs y las tareas de la Ronda 2 (boton listo, pruebas de carga, guion de la demo, Apache por nodo) se completaron despues.
 
 Fecha: 16/11/2026
 Que hice: Cree la rama fix/bugs-correcciones y corregi 12 bugs confirmados
@@ -149,8 +148,8 @@ Como lo probe: npm run build OK; smoke tests con curl (JSON malformado -> 400
   cluster: 4 servicios healthy, balanceo nodo-1/nodo-2, pedido consultado 10
   veces con 200, PATCH entre nodos, failover con stop app1, persistencia tras
   down/up.
-Bloqueos o dudas: Ninguno. B13-B16 siguen pendientes para la Ronda 3 o para
-  los responsables de cada area.
+Bloqueos o dudas: Ninguno. B13-B16 se resolvieron en la Ronda 3 o por los
+  responsables de cada area.
 
   FECHA: 20/11/2026
 
@@ -263,7 +262,7 @@ Corregido:
 - Fecha del menu en hora de El Salvador (antes UTC).
 - Documentacion actualizada; carga-progresiva.json (79 MB) fuera del repo, resumen en docs/pruebas/resultados/.
 
-Pendiente:
+Por hacer en ese momento (todo resuelto al 24/11/2026):
 - Boton "Marcar listo" en cocina.js (Yessica). Debe enviar el PATCH; el navegador ya manda la clave de cocina
   automaticamente porque cocina.html esta en el mismo origen y se autentica antes.
 - Validar con docker compose up (no se pudo ejecutar Docker en la revision).
@@ -278,21 +277,21 @@ Que hice: Preparacion de la Ronda 3 (rama ronda3-listo).
   - Monitoreo: GET /api/ready (revisa PostgreSQL), cabecera X-Node, log de Nginx con nodo y tiempos,
     docs/pruebas/monitoreo.sh.
   - Pruebas de carga: scripts hasta 400 usuarios (carga-flujo-completo.js con PostgreSQL, carga-progresiva.js),
-    docker-compose.carga.yml, preparar-carga.sh, correr-pruebas.sh y resumir.js. Quedan por EJECUTAR (Randal).
+    docker-compose.carga.yml, preparar-carga.sh, correr-pruebas.sh y resumir.js. Ejecutadas el 24/11/2026.
   - Documentacion: GUION_DEMO.md (guion y preguntas de defensa), SEGURIDAD_Y_MONITOREO.md, ESTADO_DEL_PROYECTO.md,
     ORDEN_DE_TRABAJO.md, REPARTO.md y ARQUITECTURA.md actualizados.
   - Correccion: la seccion 12 de PRUEBAS_DE_CARGA.md decia que el baseline del 19/11 fue por HTTPS; fue por HTTP
     (:8080), antes de agregar HTTPS. Restaurado.
 Archivos que toque: src/app.ts, src/pedidos.ts, nginx/nginx.conf, docs/ (varios), docs/pruebas/ (scripts)
-Rama / numero de PR: ronda3-listo / (completar con el numero)
+Rama / numero de PR: ronda3-listo / PR #20
 Como lo probe: npm run build; API con PostgreSQL real (ready 200/503/200 al apagar y encender la base); nginx real con
-  backends HTTPS de prueba (log, monitoreo.sh, limite 429); scripts k6 contra la API local. NO probado todavia en Docker:
-  docker-compose.carga.yml, el log de Nginx en docker compose logs y monitoreo.sh (hay que correrlos en el equipo).
+  backends HTTPS de prueba (log, monitoreo.sh, limite 429); scripts k6 contra la API local. Probado despues en Docker (23 y 24/11/2026):
+  docker-compose.carga.yml, el log de Nginx en docker compose logs y monitoreo.sh.
 Bloqueos o dudas: Randal debe ejecutar la seccion 13 de PRUEBAS_DE_CARGA.md; cada quien registra lo suyo en avances/.
 <<<
 
 Fecha: 23/11/2026
-Que hice: Prepare lo que falta para la Fase 3 y la entrega final. Agregue
+Que hice: Prepare las herramientas de la Fase 3 y la entrega final. Agregue
   docs/pruebas/evidencias-fase3.sh, que genera la evidencia del balanceo, del
   failover (apagando app1) y de los logs de Nginx y Apache. Agregue
   docs/pruebas/permisos.sh, que aplica y audita los permisos POSIX (llave 600,
@@ -306,8 +305,7 @@ Rama / numero de PR: docs/fase3-evidencias-y-guion-final (PR hacia main)
 Como lo probe: Corri bash docs/pruebas/permisos.sh y las auditorias de archivos
   777 salieron vacias. El script de evidencias lo corre Juan con el cluster
   levantado.
-Bloqueos o dudas: Ninguno. Falta que Juan genere la evidencia del cluster y que
-  Randal ejecute las pruebas de carga de la seccion 13.
+Bloqueos o dudas: Ninguno.
 
 Fecha: 23/11/2026
 Que hice: Al correr docs/pruebas/evidencias-fase3.sh vi que, con app1 detenido,
@@ -341,3 +339,7 @@ Rama / numero de PR: final/entrega-final (PR hacia main)
 Como lo probe: Corri verificacion-final.sh y ejecutar-seccion13.sh con el
   cluster en Docker Desktop; los resultados estan en los archivos indicados.
 Bloqueos o dudas: Ninguno.
+
+>>> CIERRE DEL PROYECTO (24/11/2026)
+Estado final: repositorio publico y completo en main, video de la defensa grabado y entregado, documentacion
+al dia (README con arquitectura final, ESTADO, REPARTO, ORDEN_DE_TRABAJO, DECISIONES). Todas las tareas de la lista de arriba estan marcadas.

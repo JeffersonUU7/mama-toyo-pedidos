@@ -18,8 +18,8 @@ TAREAS (cambia [ ] por [x] cuando las termines)
 [x] Ronda 1: verificar el failover ("docker compose stop app1" y el sitio sigue respondiendo)
 [x] Ronda 1: reportar o corregir errores en docker-compose.yml y nginx/nginx.conf
 [x] Ronda 2: agregar el servicio de persistencia compartida en Compose
-[ ] Ronda 2: preparar y ensayar la demo de failover
-[ ] Ronda 3: ensayo de la defensa oral
+[x] Ronda 2: preparar y ensayar la demo de failover
+[x] Ronda 3: ensayo de la defensa oral
 
 REGISTRO DE AVANCES
 -----------------------------------------------------------------------
@@ -45,3 +45,6 @@ Que hice:Probe el levantamiento del cluster, el balanceo entre nodo-1 y nodo-2 y
 "Como lo probe: Ejecute docker compose up --build -d, confirme con docker compose ps que db, app1, app2 y nginx levantan sanos, probe 4 peticiones seguidas a /health alternando nodo-1 y nodo-2, y valide el failover con docker compose stop app1.",
 Bloqueos o dudas: Ninguno
 
+>>> CIERRE DEL PROYECTO (24/11/2026)
+Estado final de esta area: El cluster de 2 nodos con Nginx, health check y failover esta terminado; la evidencia esta en docs/evidencias/fase3/ y docs/evidencias/final/.
+Todas las tareas de la lista de arriba estan marcadas; el video de la defensa final incluye la parte de esta area.
