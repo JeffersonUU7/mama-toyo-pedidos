@@ -1,6 +1,6 @@
 # Estado del Proyecto — Mamá Toyo (24/11/2026)
 
-> Documento único de referencia para la defensa. Resume qué está hecho, qué falta y cómo verificarlo.
+> Documento único de referencia para la defensa. Resume qué está hecho y cómo verificarlo.
 > Fuente de verdad: `git log`, `avances/` y el código en `main`.
 
 ---
@@ -12,7 +12,7 @@
 | Clase 29 — Propuesta | ✅ | Equipo formado, repo creado |
 | Clase 33 — Fase 2 | ✅ | Contenedor + Apache/HTTPS + docs |
 | Clase 36 — Clúster + BD | ✅ | Nginx + 2 nodos + PostgreSQL, botón "Marcar listo" (PR #18), guion de demo |
-| Clase 39 — Final + Defensa | 🟡 | Todo implementado y probado; falta grabar y entregar el video de defensa |
+| Clase 39 — Final + Defensa | ✅ | Todo implementado, probado y grabado en el video de defensa |
 
 ---
 
@@ -44,13 +44,13 @@
 
 ---
 
-## Antes de entregar
+## Entrega final
 
 | Tarea | Estado |
 |---|---|
 | Pruebas de carga de la sección 13 | ✅ Ejecutadas el 24/11/2026 |
 | Verificación final del clúster (failover, persistencia, cocina, monitoreo) | ✅ `docs/evidencias/final/verificacion-final.txt` |
-| Video de defensa (mínimo 15 min, todos en cámara) | ⬜ Por grabar |
+| Video de defensa (mínimo 15 min, todos en cámara) | ✅ Grabado: https://drive.google.com/file/d/1kKfQKJ8vWu1KezuEdiH6FU_PUzzJZYZt/view?usp=drivesdk |
 
 ---
 

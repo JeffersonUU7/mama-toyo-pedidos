@@ -20,7 +20,7 @@ TAREAS (cambia [ ] por [x] cuando las termines)
 [x] Ronda 1: verificar que "docker build" construye la imagen sin errores
 [x] Ronda 1: habilitar CORS solo para desarrollo
 [x] Ronda 2: implementar la persistencia compartida de pedidos (segun decision del equipo)
-[ ] Ronda 3: ensayo de la defensa oral
+[x] Ronda 3: ensayo de la defensa oral
 
 REGISTRO DE AVANCES
 -----------------------------------------------------------------------
@@ -64,7 +64,7 @@ Archivos que toque:
 - avances/02-contenedor.txt
 
 Rama / numero de PR:
-avance/brissvey-ronda2 / Pendiente de creacion.
+avance/brissvey-ronda2 (PR #13)
 
 Como lo probe:
 - npm run build
@@ -79,6 +79,10 @@ Como lo probe:
 - Prueba de conexion entre Docker y PostgreSQL.
 
 Bloqueos o dudas:
-- Pendiente integrar la implementacion con el docker-compose.yml oficial del equipo, a cargo de Juan.
+- La implementacion se integro despues con el docker-compose.yml del equipo (Juan, PR #12).
 
 <<<
+
+>>> CIERRE DEL PROYECTO (24/11/2026)
+Estado final de esta area: La aplicacion Express/TypeScript (src/), su Dockerfile, la persistencia en PostgreSQL y la ruta PATCH /api/pedidos/:numero estan terminadas y corren en el cluster.
+Todas las tareas de la lista de arriba estan marcadas; el video de la defensa final incluye la parte de esta area.

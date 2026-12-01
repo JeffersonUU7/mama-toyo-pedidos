@@ -7,6 +7,8 @@ El local es pequeño y en el almuerzo se forman filas: el sitio permite ver el m
 y le da a la cocina una lista de pedidos pendientes. El menú y los precios son los del comedor
 (ver [docs/MENU.md](docs/MENU.md)); cada plato tiene un precio mínimo y uno máximo.
 
+**Video de la defensa final:** https://drive.google.com/file/d/1kKfQKJ8vWu1KezuEdiH6FU_PUzzJZYZt/view?usp=drivesdk
+
 ## Arquitectura
 
 ```mermaid

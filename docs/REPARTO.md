@@ -42,8 +42,8 @@ El detalle de cada tarea y su registro de avances está en la carpeta `avances/`
 - [x] (4) HTTPS en el balanceador Nginx (validado con `docker compose up` el 22/11/2026)
 - [x] (6) Seguridad y monitoreo aplicados (temas de la Clase 37): ver `docs/SEGURIDAD_Y_MONITOREO.md`. Implementado en las ramas de auditoría; Randal debe revisarlo y poder explicarlo
 - [x] (6) Dimensionamiento validado con pruebas de carga reales (sección 13 de `docs/PRUEBAS_DE_CARGA.md`, 24/11/2026)
-- [x] (1) Documentación final y diagrama actualizado (22/11/2026; revisar una última vez antes de entregar)
-- [ ] (todos) Preparar y ensayar la defensa oral; todos deben poder explicar todo el sistema
+- [x] (1) Documentación final y diagrama actualizado (22/11/2026; revisada de nuevo el 24/11/2026)
+- [x] (todos) Defensa oral preparada y grabada en video; todos explican el sistema
 
 ## Criterios de la entrega final (referencia)
 

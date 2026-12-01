@@ -33,7 +33,7 @@ Las decisiones y el **contrato entre Juan y Brissvey** (nombres, variables, tabl
 |---|---|---|---|
 | 5 | Juan | **Primero:** probar `docker compose up --build`, confirmar balanceo y failover, y registrarlo en su avance. **Luego:** servicio `db` y `DATABASE_URL` en los dos nodos, según el contrato. | ✅ Hecho (PR #12, avance 15/11) |
 | 2 | Brissvey | Pedidos en PostgreSQL en `src/pedidos.ts` (paquete `pg`, tabla creada al arrancar, memoria si no hay `DATABASE_URL`). Después, la ruta `PATCH /api/pedidos/:numero`. | ✅ Hecho (PR #13) |
-| 6 | Randal | Pruebas de carga con 1 y con 2 nodos, hasta 400 usuarios virtuales. Hecho: baseline, 5 usuarios y progresiva hasta 300 (por HTTP, antes de HTTPS). **Falta:** ejecutar la sección 13 de `docs/PRUEBAS_DE_CARGA.md` por HTTPS y pegar los resultados. | ⬜ Falta ejecutar (scripts listos) |
+| 6 | Randal | Pruebas de carga con 1 y con 2 nodos, hasta 400 usuarios virtuales. Sección 13 de `docs/PRUEBAS_DE_CARGA.md` ejecutada por HTTPS el 24/11/2026 (flujo completo con PostgreSQL, 400 usuarios, 2 nodos contra 1); resultados en `docs/PRUEBAS_DE_CARGA.md`. | ✅ Hecho (24/11/2026) |
 | 3 | Yessica | Botón "marcar listo" en `cocina.html`. | ✅ Hecho (PR #18) |
 | 4 | Josué | Apache por nodo (`apache1` y `apache2`) con la misma configuración, cada uno hacia su Express (Decisión 2, etapa 2). | ✅ Hecho (PR #16) |
 | 1 | Jefferson | Guion de la demo y revisión de los PR. | ✅ Guion en `docs/GUION_DEMO.md`; PR revisados |
@@ -49,9 +49,9 @@ Las decisiones y el **contrato entre Juan y Brissvey** (nombres, variables, tabl
 ## Ronda 3: cierre → Entrega Clase 39
 
 1. ✅ Josué y Juan: Apache por nodo en `docker-compose.yml` y HTTPS en Nginx (Decisión 2, etapas 2 y 3). Validado con `docker compose up` el 22/11/2026.
-2. 🟡 Randal: seguridad y monitoreo (Clase 37). Aplicados y documentados en `docs/SEGURIDAD_Y_MONITOREO.md` (login de cocina, límite de peticiones, `/api/ready`, log de Nginx con nodo, `docs/pruebas/monitoreo.sh`). **Falta:** revisarlo, poder explicarlo, y ejecutar el dimensionamiento con pruebas reales (sección 13 de `docs/PRUEBAS_DE_CARGA.md`).
+2. ✅ Randal: seguridad y monitoreo (Clase 37) aplicados y documentados en `docs/SEGURIDAD_Y_MONITOREO.md` (login de cocina, límite de peticiones, `/api/ready`, log de Nginx con nodo, `docs/pruebas/monitoreo.sh`) y dimensionamiento ejecutado con pruebas reales (sección 13 de `docs/PRUEBAS_DE_CARGA.md`, 24/11/2026).
 3. ✅ Jefferson: documentación final y diagrama actualizados; guion de la demo y preguntas de la defensa en `docs/GUION_DEMO.md`.
-4. ⬜ **Todos** ensayan la defensa oral. Cada uno debe poder explicar cualquier parte del sistema (usar las preguntas de `docs/GUION_DEMO.md`).
+4. ✅ **Todos** ensayaron la defensa oral y la grabaron en video (entrega final).
 
 ## Cómo se registra el avance
 
