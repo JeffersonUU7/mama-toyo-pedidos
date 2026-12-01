@@ -1,4 +1,5 @@
 import express from 'express';
+import { createHash, timingSafeEqual } from 'crypto';
 import cors from 'cors';
 import { platosDelDia } from './data';
 import {
@@ -49,8 +50,33 @@ if (origenesCors.length > 0) {
 // Un pedido real pesa unos cientos de bytes: 16 kb sobran y limitan el abuso.
 app.use(express.json({ limit: '16kb' }));
 
+
+// Clave de cocina propia de la API. En el clúster la pide Nginx; en un despliegue sin Nginx
+// (por ejemplo Vercel) se activa definiendo COCINA_PASS (y, si se quiere, COCINA_USER).
+const COCINA_USER = process.env.COCINA_USER ?? 'cocina';
+const COCINA_PASS = process.env.COCINA_PASS ?? '';
+
+function exigirClaveDeCocina(req: express.Request, res: express.Response, next: express.NextFunction) {
+  if (!COCINA_PASS) return next();
+  const [tipo, credencial] = (req.headers.authorization ?? '').split(' ');
+  if (tipo === 'Basic' && credencial) {
+    const [usuario, ...resto] = Buffer.from(credencial, 'base64').toString('utf8').split(':');
+    const recibido = createHash('sha256').update(`${usuario}:${resto.join(':')}`).digest();
+    const esperado = createHash('sha256').update(`${COCINA_USER}:${COCINA_PASS}`).digest();
+    if (timingSafeEqual(recibido, esperado)) return next();
+  }
+  res.setHeader('WWW-Authenticate', 'Basic realm="Cocina"');
+  return res.status(401).json({ error: 'Se requiere usuario y contraseña de la cocina' });
+}
+
 // Router de la API.
 const api = express.Router();
+
+// La cocina (ver pedidos pendientes y marcarlos listos) solo se protege si se definió COCINA_PASS.
+api.use((req, res, next) => {
+  const esCocina = req.path === '/cocina' || (req.method === 'PATCH' && req.path.startsWith('/pedidos/'));
+  return esCocina ? exigirClaveDeCocina(req, res, next) : next();
+});
 
 // Health check
 api.get('/health', (_req, res) => {
